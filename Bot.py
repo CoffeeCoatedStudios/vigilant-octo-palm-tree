@@ -9,7 +9,6 @@ import asyncio
 import datetime
 
 # --- ⚙️ SECTION 1: CONFIGURATION ---
-TOKEN = 'MTQ1NjQzNTI2MjEzMjMyNjQzMg.GnUZbv.5Vz6px_foJnynqq8uFnnR0FLF_I4SQxsVct0_w'
 OWNER_ID = 1052736330775416833 
 BOSS_ROLES = [1449806914350354432, 1452264845989908541, 1456471157367898316, 1451958133361737801, 1448476630958997647, 1418033402921095229]
 TOGGLE_KEY = "dave 2026Safe19871983Bitof87"
@@ -182,5 +181,6 @@ async def springlock(itn: discord.Interaction):
     if random.randint(1, 10) == 1:
         await itn.response.send_message("💀 **CRUNCH.**"); await itn.user.kick()
     else: await itn.response.send_message("🎭 You survived. +10,000c.")
+
 
 client.run(TOKEN)
